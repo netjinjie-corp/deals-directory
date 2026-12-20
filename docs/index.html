@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>goodsMart — Open Data</title>
+<meta name="description" content="Verified, machine-readable data about goodsMart (www.temu.fyi): 12,700 indexed pages, collection method, and downloadable CSV.">
+<link rel="canonical" href="https://data.temu.fyi/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="goodsMart — Open Data">
+<link rel="stylesheet" href="/assets/style.css"></head><body><div class="wrap">
+<span class="badge">OPEN DATA · SNAPSHOT 2026-12-20</span>
+<h1>goodsMart — Open Data</h1>
+<p class="lead">Free Amazon product discovery and comparison across 28 departments.</p>
+<div class="source">This is a <strong>data documentation site</strong> — a verifiable, machine-readable description of what <a href="https://www.temu.fyi/">www.temu.fyi</a> contains. It is published by the same publisher as the live site. <strong>Visit the live site → <a href="https://www.temu.fyi/">https://www.temu.fyi/</a></strong></div>
+<h2>Site footprint</h2>
+<p>Every number below is measured from the live site's own public sitemap on the snapshot date, not estimated.</p>
+<table><thead><tr><th>Metric</th><th>Count</th></tr></thead><tbody>
+<tr><td>Total URLs across sitemaps</td><td>13,955</td></tr>
+<tr><td>Product pages</td><td>12,700</td></tr>
+<tr><td>Department (/d/) pages</td><td>28</td></tr>
+<tr><td>Sitemap files</td><td>16</td></tr>
+</tbody></table>
+<h2>Download the dataset</h2>
+<p>The full index — <strong>12,700 rows</strong> plus a header — is available as CSV under CC0 1.0.</p>
+<a class="btn" href="/data/products.csv">Download products.csv (12,700 rows)</a>
+<h3>Fields</h3><table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><code>slug</code></td><td>URL slug of the product page (Amazon ASIN)</td></tr>
+<tr><td><code>title</code></td><td>Normalized label derived from the slug</td></tr>
+<tr><td><code>url</code></td><td>Absolute canonical product URL on the live site</td></tr>
+</tbody></table>
+<h3>Sample rows</h3><pre>
+slug,title,url
+
+B0H9YF8H44,B0H9Yf8H44,https://www.temu.fyi/products/B0H9YF8H44
+
+B0DHHWC1W7,B0Dhhwc1W7,https://www.temu.fyi/products/B0DHHWC1W7
+
+B0GRK9KZ2P,B0Grk9Kz2P,https://www.temu.fyi/products/B0GRK9KZ2P
+
+B0C6LNFHTP,B0C6Lnfhtp,https://www.temu.fyi/products/B0C6LNFHTP
+
+B0CMWVY4YM,B0Cmwvy4Ym,https://www.temu.fyi/products/B0CMWVY4YM
+
+</pre>
+<h2>How it was collected</h2>
+<p>Source: the public sitemap index at https://www.temu.fyi/sitemap.xml, which references a core sitemap and goods shards. We kept URLs matching ^https://www.temu.fyi/products/. Titles are derived from slugs deterministically.</p>
+<p>Regenerate from scratch with the script in the source repository — no API key, no login, no content scraping:</p>
+<pre>python3 scripts/build.py --sitemap https://www.temu.fyi/sitemap.xml --out data/products.csv</pre>
+<p>Source repository: <a href="https://github.com/netjinjie-corp/deals-directory">github.com/netjinjie-corp/deals-directory</a></p>
+<h2>Frequently asked questions</h2><dl class="qa">
+<dt>What is goodsMart?</dt><dd>A free Amazon product-discovery site with real ratings and direct checkout links. Not affiliated with Amazon.</dd>
+<dt>Are these live prices?</dt><dd>No. This is a URL index only — it does not record prices, stock, or ratings.</dd>
+<dt>Is it complete?</dt><dd>It covers every product URL in the sitemaps on the snapshot date. Re-run the script to refresh.</dd>
+</dl>
+<h2>Licence</h2>
+<p>CC0 1.0 for the URL index. Product names and brands belong to their owners.</p>
+<div class="foot">Published by the operator of www.temu.fyi. Snapshot 2026-12-20. · <a href="https://www.temu.fyi/">Live site</a> · <a href="/llms.txt">llms.txt</a></div>
+</div></body></html>
