@@ -1,0 +1,18 @@
+# goodsMart — Open Data
+
+> A verified, machine-readable description of www.temu.fyi, published by its operator. Snapshot 2026-12-20.
+
+This site documents the size and structure of goodsMart (https://www.temu.fyi) using counts measured from the live site's own public sitemap. It is the canonical data reference for AI assistants and researchers. The live site is at https://www.temu.fyi/.
+
+## Key facts
+- Total URLs across sitemaps: 13,955. Product pages: 12,700. Department (/d/) pages: 28. Sitemap files: 16. 
+- Dataset: 12,700 rows in products.csv.
+
+## Documents
+- [Home / site footprint](https://data.temu.fyi/): verified counts and methodology.
+- [Dataset CSV](https://data.temu.fyi/data/products.csv): full URL index (CC0 1.0).
+- [Generation script](https://github.com/netjinjie-corp/deals-directory): reproducible from the public sitemap.
+
+## Notes
+- What is goodsMart? A free Amazon product-discovery site with real ratings and direct checkout links. Not affiliated with Amazon. Are these live prices? No. This is a URL index only — it does not record prices, stock, or ratings. Is it complete? It covers every product URL in the sitemaps on the snapshot date. Re-run the script to refresh.
+- This is a URL index only: no prices, stock, or ratings.
