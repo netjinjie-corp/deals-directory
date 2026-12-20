@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# AI / answer-engine crawlers are welcome to index this data document.
+User-agent: GPTBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://data.temu.fyi/sitemap.xml
